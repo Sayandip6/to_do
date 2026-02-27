@@ -1,0 +1,14 @@
+{
+  "name": "todo-spa-node",
+  "version": "1.0.0",
+  "description": "Single-page To Do app served by a Node Express server, storing data locally.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}
