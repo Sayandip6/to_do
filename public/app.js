@@ -30,14 +30,22 @@ function App() {
     setText('');
   }
 
-  // 2nd toggle to browser storage T-T
-  function toggle(todo) { setTodos(todos.map(t => t.id === todo.id ? { ...t, completed: !todo.completed } : t )); }
+   // 2nd toggle to browser storage T-T
+  function toggle(todo) {setTodos(
+  todos.map(t =>
+    t.id === todo.id
+      ? { ...t, completed: !todo.completed }
+      : t
+  )
+); }
 
 
-  // to do doomsday button
+  // filter
+  
   function remove(id) {
     setTodos(todos.filter(t => t.id !== id));
   }
+
 
   return (
     <div>
@@ -68,5 +76,6 @@ function App() {
     </div>
   );
 }
+
 
 ReactDOM.createRoot(document.getElementById('root')).render(<App />);
