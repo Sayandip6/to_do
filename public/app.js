@@ -5,7 +5,7 @@ function App() {
   const [text, setText] = useState('');
 
 
-  // donno tf happen here 
+  // browser storage handler 🤓
   useEffect(() => {
     const saved = localStorage.getItem('todos');
     if (saved) {
@@ -30,7 +30,7 @@ function App() {
     setText('');
   }
 
-   // 2nd toggle to browser storage T-T
+   // 2nd toggle task to browser storage T-T
   function toggle(todo) {setTodos(
   todos.map(t =>
     t.id === todo.id
